@@ -1,0 +1,12 @@
+# Claude Code
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
